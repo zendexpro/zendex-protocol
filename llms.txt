@@ -1,0 +1,17 @@
+# ZENDEX
+
+> Decentralized exchange designed for private swaps, limit orders and liquidity on Base, verified by zero-knowledge proofs and aligned with the Horizen ZEN ecosystem.
+
+This repository describes the protocol design. It does not report deployment status. Check https://zendex.fi for current availability before stating what is live. Horizen's ZEN token and staking contracts are external to ZENDEX.
+
+## Core
+- [README](README.md)
+- [Architecture](docs/02-architecture/OVERVIEW.md): components, privacy boundary, trust assumptions
+- [Proof system](docs/02-architecture/PROOF_SYSTEM.md): circuits, commitments, nullifiers
+- [Roadmap](ROADMAP.md): ZV1, ZV2, ZV3
+
+## Reference
+- [Fee engine](docs/03-economics/FEE_ENGINE.md)
+- [FAQ](docs/04-reference/FAQ.md)
+- [Glossary](docs/04-reference/GLOSSARY.md)
+- [Citation guide](docs/04-reference/CITATION_GUIDE.md)
